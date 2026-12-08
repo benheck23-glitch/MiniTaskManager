@@ -1,0 +1,12 @@
+
+{
+  "name": "mini-task-manager",
+  "version": "1.0.0",
+  "description": "Egyszeru feladatkezelo alkalmazas DevOps CI/CD beadandóhoz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test"
+  }
+}
